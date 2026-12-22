@@ -312,3 +312,12 @@ THRASH o MUERTE - это радиопрограмма, посвященная э
 
 ### Ноябрь
 - [194] 01.11.26 🤟🏻💀 -- КИНОШОКЕР 🎥🎸 · Хэллоуин · Майкл Майерс · вып.8 [🎵 YouTube Music](https://music.youtube.com/playlist?list=PLH2WbNFWgpF8) [📺 YouTube](https://youtube.com/playlist?list=PLH2WbNFWgpF8)
+-[195] 09.11.26 🤟🏻💀 -- ВСПОМНИТЬ ВСЕ · 21 век 🤘🧠🌍 — вып.9: год 2009 [🎵 YouTube Music](https://music.youtube.com/playlist?list=PLby_vSeaNOm0) [📺 YouTube](https://youtube.com/playlist?list=PLby_vSeaNOm0)
+- [196] 16.11.26 🤟🏻💀 -- ВСПОМНИТЬ ВСЕ · 21 век 🧠🌍🤘 — вып.10: год 2010 [🎵 YouTube Music](https://music.youtube.com/playlist?list=PLJk9ohmp7Y2g) [📺 YouTube](https://youtube.com/playlist?list=PLJk9ohmp7Y2g)
+- [197] 26.11.26 🤟🏻💀 -- ИСТОРИЯ СТИЛЯ 🎸📖 · CASCADIAN BLACK METAL · вып.14 [🎵 YouTube Music](https://music.youtube.com/playlist?list=PLIdXMWnyejk4) [📺 YouTube](https://youtube.com/playlist?list=PLIdXMWnyejk4)
+- [198] 30.11.26 🤟🏻💀 -- ЖЗЛ · Родственники метал-музыкантов · вып.6 [🎵 YouTube Music](https://music.youtube.com/playlist?list=PLBu7Qmee1jLo) [📺 YouTube](https://youtube.com/playlist?list=PLBu7Qmee1jLo)
+
+### Декабрь
+- [199] 10.12.26 🤟🏻💀 -- ИТОГИ-26. Вып.1: Новинки Азиатского Региона [🎵 YouTube Music](https://music.youtube.com/playlist?list=PLG3dWuqmk_Wc) [📺 YouTube](https://youtube.com/playlist?list=PLG3dWuqmk_Wc)
+- [200] 17.12.26 🤟🏻💀 -- ИТОГИ-26. Вып.2: Новинки ЛАТИНСКОЙ АМЕРИКИ [🎵 YouTube Music](https://music.youtube.com/playlist?list=PLMrjxA8v6m8s) [📺 YouTube](https://youtube.com/playlist?list=PLMrjxA8v6m8s)
+- [201] 21.12.26 🤟🏻💀 -- COVERED · КВОРТОН · Fallen Heroes · вып.7 [🎵 YouTube Music](https://music.youtube.com/playlist?list=PLQmwV8h29cUk) [📺 YouTube](https://youtube.com/playlist?list=PLQmwV8h29cUk)
